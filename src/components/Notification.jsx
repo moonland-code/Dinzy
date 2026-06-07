@@ -29,7 +29,7 @@ const notifications = [
 
 export default function NotificationNav({ onClose }) {
   return (
-   <div className="relative w-[430px] overflow-hidden rounded-[28px] border border-white/10 bg-black/30 backdrop-blur-[40px] shadow-[0_0_80px_rgba(99,102,241,0.25)]">
+    <div className="relative w-[430px]  overflow-hidden rounded-[28px] border border-indigo-500/20 bg-black/95 backdrop-blur-3xl shadow-[0_0_80px_rgba(99,102,241,0.25)]">
       <div className="absolute -left-20 -top-20 h-56 w-56 rounded-full bg-indigo-500/15 blur-3xl" />
       <div className="absolute -right-20 -bottom-20 h-56 w-56 rounded-full bg-violet-500/15 blur-3xl" />
 

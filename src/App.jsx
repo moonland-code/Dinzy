@@ -192,7 +192,7 @@ export default function App() {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
           {games.map(game => (
-            <Card key={game.id} className="hover:border-indigo-700 hover:-translate-y-1 transition-all duration-200 cursor-pointer backdrop-blur-sm">
+            <Card key={game.id} className="hover:border-indigo-700 hover:-translate-y-1 transition-all duration-200 cursor-pointer backdrop-blur-sm bg-black/20">
               <Card.Header className="flex items-start justify-between pb-2">
                 <span className="text-4xl">{game.emoji}</span>
                 <div className="flex gap-2 flex-wrap justify-end">
@@ -223,7 +223,7 @@ export default function App() {
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
           {FEATURES.map(f => (
-            <Card key={f.title} className="hover:border-indigo-700 transition-colors duration-200 backdrop-blur-sm cursor-pointer">
+            <Card key={f.title} className="hover:border-indigo-700 transition-colors duration-200 backdrop-blur-sm bg-black/20 cursor-pointer">
               <Card.Content className="flex items-start gap-4 py-5">
                 <div className="w-11 h-11 rounded-xl  border border-indigo-700 flex items-center justify-center text-xl shrink-0">
                   {f.icon}
@@ -241,7 +241,7 @@ export default function App() {
       <Separator />
 
       {/* ── LEADERBOARD ─────────────────────────────────────────────────── */}
-      <section className="py-20 px-6 max-w-4xl mx-auto backdrop-blur-sm border border-gray-800 rounded-2xl">
+      <section className="py-20 px-6 max-w-4xl mx-auto backdrop-blur-sm bg-black/20 border border-gray-800 rounded-2xl">
         <Card>
           <Card.Content className="p-8">
             <div className="flex items-center justify-between mb-6 flex-wrap gap-3">
@@ -301,7 +301,7 @@ export default function App() {
       </section>
 
       {/* ── FOOTER ──────────────────────────────────────────────────────── */}
-      <footer className="border-t border-gray-800 pt-12 pb-8 px-6 backdrop-blur-sm">
+      <footer className="border-t border-gray-800 pt-12 pb-8 px-6 backdrop-blur-sm bg-black/30">
         <div className="max-w-6xl mx-auto">
           <div className="grid grid-cols-1 md:grid-cols-4 gap-10 mb-10">
             <div className="md:col-span-1">
